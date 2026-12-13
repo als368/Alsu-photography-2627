@@ -119,7 +119,7 @@ dialog::backdrop{background:rgba(20,15,25,.92)}
 <script>
 /* =====================================================================
    EDIT YOUR PHOTOS HERE
-   - Put every photo in the folder named  images  (same level as this file)
+   - Photos go in the same folder as this file (the main folder of the repository)
    - Type each filename EXACTLY as it appears in that folder
      (capital letters, underscores and .jpg all matter)
    - Missing photos are skipped. An album with no photos is hidden.
@@ -127,28 +127,31 @@ dialog::backdrop{background:rgba(20,15,25,.92)}
 const ALBUMS = [
   { id:'networking-panels', title:'Networking Panels',
     blurb:'Speakers, conversations and connections from networking panel events.',
-    files:['IMG_5426.jpg','IMG_5430.jpg','IMG_5433.jpg','IMG_5436.jpg','IMG_5466.jpg','IMG_5721.jpg','IMG_5756.jpg'] },
+    files:['IMG_5400 (1).jpg','IMG_5415 (1).jpg','IMG_5426.jpg','IMG_5430.jpg','IMG_5433.jpg','IMG_5436.jpg','IMG_5444 (1).jpg','IMG_5466.jpg','IMG_5721.jpg','IMG_5756.jpg'] },
   { id:'go-eng-girl', title:'Go Eng Girl!',
     blurb:'Girls exploring engineering, hands-on and full of curiosity.',
-    files:['_MG_goenggirl.jpg','_MG_5454.jpg','_MG_5669.jpg','_MG_5677.jpg','_MG_5682.jpg','IMG_6785.jpg','IMG_6793.jpg','IMG_6828.jpg'] },
+    files:['_MG_goenggirl.jpg','_MG_5454.jpg','_MG_5669.jpg','_MG_5677.jpg','_MG_5682.jpg','IMG_6785.jpg','IMG_6793.jpg','IMG_6828.jpg','_MG_goenggirl 2.jpg','_MG_5669 2.jpg','_MG_5682 2.jpg','IMG_6785 2.jpg','IMG_6793 2.jpg','IMG_6828 2.jpg'] },
   { id:'nvidia-x-wise', title:'NVIDIA x WISE',
     blurb:'Women in science and engineering coming together with NVIDIA.',
-    files:['IMG_1011.jpg','DSC01608.jpg','IMG_4860.jpg','IMG_4866.jpg','IMG_4885.jpg'] },
+    files:['DSC01608.jpg','IMG_4860.jpg','IMG_4866.jpg','IMG_4885.jpg','IMG_4895.JPG','IMG_4899.JPG','IMG_4900.JPG','IMG_4901.JPG','IMG_4903.JPG','IMG_4912.JPG','IMG_4921.JPG','IMG_4940.jpg'] },
   { id:'sickkids-ssure', title:'SickKids SSURE Highlights',
     blurb:'Moments from the SickKids SSURE research program.',
-    files:['IMG_6893.jpg','IMG_6914_2.jpg','IMG_6922_2.jpg','IMG_6939.jpg','IMG_6954_2.jpg','IMG_7017.jpg','IMG_7099.jpg','IMG_7264.jpg'] },
+    files:['IMG_6893.jpg','IMG_6914_2.jpg','IMG_6922_2.jpg','IMG_6939.jpg','IMG_6954_2.jpg','IMG_7017.jpg','IMG_7099 11.30.24 AM.jpg'] },
   { id:'hart-house-exhibit', title:'U of T Hart House Exhibit Submission',
     blurb:'My photography submission for the Hart House exhibit.',
-    files:['mateoshoot1.jpg','mateoshoot2.jpg','Sabaa_Rashid_2.jpg','Xinran_Xu_2.jpg','photo2.jpg','IMG_0926.jpg','IMG_0931.jpg'] },
+    files:['mateoshoot1.jpg','mateoshoot2.jpg','Sabaa_Rashid_2.jpg','Xinran_Xu_2.jpg','photo2.jpg','photo2 2.jpg'] },
   { id:'girls-in-med-research', title:'Girls in Med Research Competition',
     blurb:'Presentations, teamwork and the thrill of competition day.',
-    files:['_MG_5707.jpg','_MG_5708.jpg','photo1.jpg'] }
+    files:['_MG_5707.jpg','_MG_5708.jpg','photo1.jpg'] },
+  { id:'more-moments', title:'More Moments',
+    blurb:'A few more frames from around the projects.',
+    files:['IMG_2890.JPG','Screenshot 2026-11-07 at 11.31.33 AM.jpg','Screenshot 2026-11-07 at 11.32.05 AM.jpg'] }
 ];
 
 // Photos shown in the tilted strip at the top
-const STRIP = ['IMG_1011.jpg','mateoshoot1.jpg','_MG_5708.jpg','IMG_5430.jpg','IMG_6939.jpg','IMG_4885.jpg'];
+const STRIP = ['IMG_4899.JPG','mateoshoot1.jpg','_MG_5708.jpg','IMG_5430.jpg','IMG_6939.jpg','IMG_4885.jpg'];
 
-const FOLDER = 'images/';
+const FOLDER = '';  // photos sit in the same folder as this file
 /* ===================================================================== */
 
 const $ = (id) => document.getElementById(id);
